@@ -1,0 +1,41 @@
+main {
+    width: 83%;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.txt-cont {
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-img {
+    height: 250px;
+}
+
+.red-btn {
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: red;
+    color: #fff !important;
+    border: 0;
+    width: 50%;
+    height: 30px;
+    margin: 0 auto;
+    margin-top: auto;
+     align-self: baseline;
+}
+
+.upper-txt {
+    display: flex;
+    flex-direction: column;
+    height: 30%;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}

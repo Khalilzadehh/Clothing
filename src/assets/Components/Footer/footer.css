@@ -1,0 +1,10 @@
+footer {
+    padding: 30px;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.red {
+    color: red;
+}
